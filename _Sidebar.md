@@ -1,6 +1,6 @@
 - [Home](https://github.com/creepycats/gatoclient/wiki)
 - [Installation](https://github.com/creepycats/gatoclient/wiki/Installation)
-- [Features]()
+- [Features](https://github.com/creepycats/gatoclient/wiki/Features)
   - [Standard]()
   - [Modules]()
   - [Badges]()
